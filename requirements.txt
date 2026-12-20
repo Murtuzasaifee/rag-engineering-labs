@@ -16,3 +16,7 @@ tavily-python>=0.8,<1
 # Notebooks 03-05
 langgraph>=1.0
 langchain-openai>=1.0
+
+# Jupyter (only needed if you install with `uv pip install -r requirements.txt`
+# instead of `uv sync --all-groups`)
+notebook>=7.0

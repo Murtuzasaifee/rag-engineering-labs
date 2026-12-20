@@ -1,0 +1,30 @@
+[project]
+name = "advanced-rag-module-11"
+version = "1.0.0"
+description = "Five beginner-friendly Jupyter notebooks on advanced RAG: vector quantization, exact & semantic caching, and Self-RAG / CRAG / Adaptive-RAG as small LangGraph graphs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    # notebook 01 — Qdrant vector quantization
+    "qdrant-client==1.20.1",
+    "numpy>=1.24",
+    # notebook 02 — RedisVL exact & semantic cache
+    "redisvl==0.23.0",
+    "sentence-transformers>=3.0",
+    # notebooks 02-05 — live LLM / embedding calls
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+    # notebook 04 — Tavily web-search fallback
+    "tavily-python>=0.8,<1",
+    # notebooks 03-05 — LangGraph advanced-RAG labs
+    "langgraph>=1.0",
+    "langchain-openai>=1.0",
+]
+
+[dependency-groups]
+dev = [
+    "notebook>=7.0",
+]
+
+[tool.uv]
+package = false
