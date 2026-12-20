@@ -3,3 +3,7 @@ __pycache__/
 .env
 .venv/
 .DS_Store
+
+# local-only maintainer tooling (see AGENTS.md — not for the public repo)
+AGENTS.md
+scripts/
