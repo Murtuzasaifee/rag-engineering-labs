@@ -187,10 +187,3 @@ rag-engineering-labs/
 - **First run of Lab 02**: `redis/langcache-embed-v2` downloads once via `HFTextVectorizer` and is cached locally afterwards.
 - **Cleanup**: Labs `01` and `02` include cleanup cells to remove test collections and cache entries when you're done.
 
----
-
-<div align="center">
-
-Maintained by **Murtuza Saifee** · [GitHub](https://github.com/Murtuzasaifee)
-
-</div>
