@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛰️ Advanced RAG — Module 11
+# 🛰️ RAG Engineering Labs
 
 **Five beginner-friendly Jupyter notebooks that take you inside the machinery of
 modern RAG systems** — from how vectors are compressed in a real vector database,
@@ -66,8 +66,8 @@ result **live** against real services.
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/sourangshupal/advanced-rag-module-11.git
-cd advanced-rag-module-11
+git clone https://github.com/Murtuzasaifee/rag-engineering-labs.git
+cd rag-engineering-labs
 ```
 
 ### 2️⃣ Install dependencies with uv
@@ -142,6 +142,6 @@ and pull requests are welcome.
 
 <sub>Built for teaching advanced RAG, one small measurable step at a time. 🎓</sub>
 
-**— SP** · [github.com/sourangshupal](https://github.com/sourangshupal)
+**— Murtuza Saifee** · [github.com/Murtuzasaifee](https://github.com/Murtuzasaifee)
 
 </div>

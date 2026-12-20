@@ -1,5 +1,5 @@
 [project]
-name = "advanced-rag-module-11"
+name = "rag-engineering-labs"
 version = "1.0.0"
 description = "Five beginner-friendly Jupyter notebooks on advanced RAG: vector quantization, exact & semantic caching, and Self-RAG / CRAG / Adaptive-RAG as small LangGraph graphs."
 readme = "README.md"
