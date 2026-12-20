@@ -28,6 +28,8 @@ that 03–05 spend.
 - **Docker** (for notebooks 01 and 02)
 - **An OpenAI API key** (notebooks 02–05 make live LLM/embedding calls;
   notebook 01 needs no key)
+- **A Tavily API key** (notebook 04's web-search fallback; free tier,
+  from [tavily.com](https://www.tavily.com/))
 
 ## Quickstart
 
@@ -38,8 +40,9 @@ docker compose up -d
 # 2. install the Python dependencies
 pip install -r requirements.txt
 
-# 3. set your key
-export OPENAI_API_KEY=sk-...
+# 3. put your keys in a local .env file (it is gitignored)
+cp .env.example .env
+#    ...then edit .env and paste your OPENAI_API_KEY and TAVILY_API_KEY
 
 # 4. open any notebook and run all cells, top to bottom
 jupyter notebook
@@ -54,9 +57,10 @@ colliding with any local Qdrant/Redis you may already have.
   number is measured live from the servers/LLM, so your run will be close to
   but not exactly the same as the samples — that is expected and part of the
   lesson.
-- Notebook 04's "web search" is a tiny built-in dictionary of extra documents, a
-  clearly labeled stand-in for a real search API (e.g. Tavily), so the module
-  needs only an OpenAI key.
+- The notebooks read their keys from a `.env` file next to them (via
+  `python-dotenv`): `cp .env.example .env` and fill in your keys.
+- Notebook 04's "web search" calls the **real Tavily search API** — keep its
+  usage modest to stay on the free tier.
 - The embedding model used in notebooks 02 and 04
   (`redis/langcache-embed-v2`) downloads once on first run and is cached on
   your machine afterwards.

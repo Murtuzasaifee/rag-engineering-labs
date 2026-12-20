@@ -8,6 +8,10 @@ sentence-transformers>=3.0
 
 # Notebooks 02-05 (live LLM / embedding calls)
 openai>=1.0
+python-dotenv>=1.0
+
+# Notebook 04 (web-search fallback)
+tavily-python>=0.8,<1
 
 # Notebooks 03-05
 langgraph>=1.0
