@@ -1,14 +1,16 @@
 # Servers for notebooks 01 (Qdrant) and 02 (Redis).
 # Ports are chosen to avoid clashing with a local Qdrant (6333) or Redis (6379).
+name: rag-engineering-labs
+
 services:
   qdrant:
     image: qdrant/qdrant:v1.20.4
-    container_name: rag-labs-qdrant
+    container_name: rag-engineering-labs-qdrant
     ports:
       - "127.0.0.1:6335:6333"
 
   redis:
     image: redis:8.4.10
-    container_name: rag-labs-redis
+    container_name: rag-engineering-labs-redis
     ports:
       - "127.0.0.1:16380:6379"
