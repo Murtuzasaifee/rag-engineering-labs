@@ -3,12 +3,12 @@
 services:
   qdrant:
     image: qdrant/qdrant:v1.20.4
-    container_name: module11-qdrant
+    container_name: rag-labs-qdrant
     ports:
       - "127.0.0.1:6335:6333"
 
   redis:
     image: redis:8.4.10
-    container_name: module11-redis
+    container_name: rag-labs-redis
     ports:
       - "127.0.0.1:16380:6379"
